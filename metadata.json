@@ -1,0 +1,6 @@
+{
+  "name": "HF4All",
+  "description": "Local Android SSH controller for deploying and managing Hugging Face Spaces on remote cloud GPU hosts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

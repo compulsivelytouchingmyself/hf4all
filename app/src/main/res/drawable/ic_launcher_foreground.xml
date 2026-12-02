@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- GPU Die Outer Chip with Pins -->
+    <path
+        android:fillColor="#FFB800"
+        android:pathData="M34,34 L74,34 C76.2,34 78,35.8 78,38 L78,70 C78,72.2 76.2,74 74,74 L34,74 C31.8,74 30,72.2 30,70 L30,38 C30,35.8 31.8,34 34,34 Z M38,40 L38,68 L70,68 L70,40 Z" />
+    <!-- Top pins -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M39,24 L43,24 L43,32 L39,32 Z M52,24 L56,24 L56,32 L52,32 Z M65,24 L69,24 L69,32 L65,32 Z" />
+    <!-- Bottom pins -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M39,76 L43,76 L43,84 L39,84 Z M52,76 L56,76 L56,84 L52,84 Z M65,76 L69,76 L69,84 L65,84 Z" />
+    <!-- Left pins -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M22,41 L28,41 L28,45 L22,45 Z M22,52 L28,52 L28,56 L22,56 Z M22,63 L28,63 L28,67 L22,67 Z" />
+    <!-- Right pins -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M80,41 L86,41 L86,45 L80,45 Z M80,52 L86,52 L86,56 L80,56 Z M80,63 L86,63 L86,67 L80,67 Z" />
+    <!-- Center Lightning / GPU Compute Bolt -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M57,43 L44,56 L53,56 L50,66 L64,52 L55,52 Z" />
+</vector>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HF4All</string>
+
+    <!-- Navigation -->
+    <string name="nav_connections">Hosts</string>
+    <string name="nav_launch">Launch</string>
+    <string name="nav_session">Session</string>
+    <string name="nav_deployments">Deployments</string>
+
+    <!-- Connections -->
+    <string name="connections_title">GPU Hosts</string>
+    <string name="connections_subtitle">Direct SSH profiles for cloud GPU instances</string>
+    <string name="action_new_connection">New Connection</string>
+    <string name="action_connect">Connect</string>
+    <string name="action_test">Test</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_delete">Delete</string>
+    <string name="empty_connections_title">No GPU Hosts Yet</string>
+    <string name="empty_connections_body">Paste a Vast.ai ssh:// URL or any SSH command to save your first remote GPU profile.</string>
+
+    <!-- Launch -->
+    <string name="launch_title">Deploy Space</string>
+    <string name="launch_mode_space">Space Deployment</string>
+    <string name="launch_mode_files_only">File Manager Only</string>
+    <string name="action_launch">Launch</string>
+
+    <!-- Session -->
+    <string name="session_title">Active Session</string>
+    <string name="tab_overview">Console</string>
+    <string name="tab_space">Space</string>
+    <string name="tab_files">Files</string>
+    <string name="action_reconnect_tunnel">Reconnect Tunnel</string>
+    <string name="action_disconnect">Disconnect</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_restart">Restart</string>
+    <string name="action_logs">Logs</string>
+    <string name="action_status">Status</string>
+    <string name="action_doctor">Doctor</string>
+    <string name="action_sync_back">Sync Back</string>
+    <string name="action_export_log">Export Log</string>
+
+    <!-- Deployments -->
+    <string name="deployments_title">Saved Deployments</string>
+    <string name="empty_deployments_title">No Saved Deployments</string>
+    <string name="empty_deployments_body">Deploy a Hugging Face Space or File Manager to manage, inspect logs, or reconnect tunnels later.</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notif_channel_name">HF4All SSH Tunnels</string>
+    <string name="notif_channel_desc">Keeps SSH sessions and local Gradio/Files port forwards active while backgrounded.</string>
+    <string name="notif_title_active">HF4All Session Active</string>
+    <string name="notif_action_disconnect">Disconnect</string>
+</resources>
